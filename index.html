@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mmaah Dashboard</title>
+<meta name="description" content="Alle Mmaah Projekte an einem Ort: Standorte mit 3D Ansicht, Beklebung, Kampagnen, Verpackung, Marke und 3D Modelle.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FCFAF7">
+<link rel="icon" type="image/svg+xml" href="media/icon.svg">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+  /* Hell oder Dunkel vor dem ersten Zeichnen setzen, damit nichts aufblitzt */
+  (function(){var m="auto";try{m=localStorage.getItem("pz-theme")||"auto";}catch(e){}
+    var d=m==="dark"||(m==="auto"&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches);
+    document.documentElement.setAttribute("data-theme",d?"dark":"light");})();
+</script>
+<link rel="stylesheet" href="style.css?v=20261205l">
+</head>
+<body>
+<a class="skip" href="#view">Zum Inhalt springen</a>
+<div class="blobs" aria-hidden="true"><i class="b1"></i><i class="b2"></i><i class="b3"></i></div>
+
+<nav class="dock" id="dock" aria-label="Schnellzugriff"></nav>
+
+<header class="top">
+  <a class="brand" href="#/start" aria-label="mmaah! Dashboard, zur Startseite">
+    <span class="brand-tile"><img src="media/icon.svg" alt="mmaah!" width="92" height="29" translate="no"></span>
+    <span class="brand-tx"><small>Dashboard</small></span>
+  </a>
+  <nav class="tabs" id="tabs" aria-label="Bereiche"></nav>
+  <div class="top-r">
+    <span class="stand" id="stand"></span>
+    <button class="icon-btn top-search" id="searchTop" type="button" aria-label="Alles durchsuchen"></button>
+  </div>
+</header>
+
+<main id="view" tabindex="-1"></main>
+
+<nav class="mdock" id="mdock" aria-label="Navigation"></nav>
+
+<dialog id="lb" class="lb" aria-label="Vorschau">
+  <div class="lb-bar">
+    <div class="lb-title"><b id="lbT"></b><span id="lbS"></span></div>
+    <div class="lb-actions">
+      <a class="btn or" id="lbDl" href="#" download><span id="lbDlI"></span>Herunterladen</a>
+      <a class="btn" id="lbTab" href="#" target="_blank" rel="noopener">Neuer Tab</a>
+      <button class="icon-btn" id="lbX" type="button" aria-label="Vorschau schließen"></button>
+    </div>
+  </div>
+  <div class="lb-stage" id="lbStage"></div>
+  <button class="icon-btn lb-nav prev" id="lbPrev" type="button" aria-label="Vorherige Datei"></button>
+  <button class="icon-btn lb-nav next" id="lbNext" type="button" aria-label="Nächste Datei"></button>
+</dialog>
+
+<dialog id="srch" class="srch" aria-label="Suche">
+  <div class="sr-in"><span id="srIc"></span><input id="srQ" type="search" placeholder="Projekt, Ort, Datei: Stuhl, Logo, GLB, Tegel …" autocomplete="off" aria-label="Suchbegriff" aria-controls="srRes"><button class="btn sm" id="srX" type="button">Esc</button></div>
+  <div class="sr-res" id="srRes" role="listbox" aria-label="Treffer"></div>
+</dialog>
+
+<dialog id="drawer" class="drawer" aria-labelledby="drT">
+  <div class="dr-hd"><h2 id="drT"></h2><button class="icon-btn" id="drX" type="button" aria-label="Schließen"></button></div>
+  <div class="dr-bd" id="drB"></div>
+</dialog>
+
+<dialog id="more" class="sheet" aria-labelledby="moreT">
+  <div class="sh-grip" aria-hidden="true"></div>
+  <div class="sh-bd" id="moreB"></div>
+</dialog>
+
+<dialog id="pr" class="pr" aria-labelledby="prT">
+  <button class="icon-btn pr-x" id="prX" type="button" aria-label="Artikel schließen"></button>
+  <div class="pr-bd" id="prB"></div>
+  <button class="icon-btn pr-nav prev" id="prPrev" type="button" aria-label="Vorheriger Artikel"></button>
+  <button class="icon-btn pr-nav next" id="prNext" type="button" aria-label="Nächster Artikel"></button>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js"}}</script>
+<script src="data.js?v=20261205e"></script>
+<script src="app.js?v=20261205j"></script>
+<script type="module" src="karte.js?v=20261205j"></script>
+</body>
+</html>
