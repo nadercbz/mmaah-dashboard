@@ -1,24 +1,16 @@
 {
- "stand": "2026-12-05T20:44Z",
+ "stand": "2026-12-06T14:24Z",
  "quellen": [
   "Bing News",
   "Google News"
  ],
  "artikel": [
   {
-   "t": "Korean BBQ mit MMAAH!: Wer kann Partner werden?",
-   "q": "franchisecheck",
-   "d": "2026-11-27",
-   "u": "https://www.franchisecheck.de/franchise-aktuell/news/1646/korean-bbq-mit-mmaah-wer-kann-partner-werden",
-   "img": "https://www.franchisecheck.de/assets/img/logo/Franchise-Check-de.jpg",
-   "txt": "Koreanisches Streetfood, ein klarer Markenauftritt und strukturierte Abläufe: MMAAH! verbindet koreanisch inspirierte ..."
-  },
-  {
    "t": "Systemgastronomie fordert Mut zu Reformen - Mmaah! gewinnt Branchenpreis / Beim BdS-Mittagsempfang 2026 steht die Wettbewerbsfähigkeit der Unternehmen im Fokus",
    "q": "ad-hoc-news",
    "d": "2026-09-18",
-   "u": "https://www.ad-hoc-news.de/wirtschaft/systemgastronomie-fordert-mut-zu-reformen-mmaah-gewinnt-branchenpreis/70126819",
-   "img": "",
+   "u": "https://www.ad-hoc-news.de/wirtschaft/systemgastronomie-fordert-mut-zu-reformen-mmaah-gewinnt-branchenpreis-beim-bds-mittagsempfang-2026/70126819",
+   "img": "https://mdb.ad-hoc-news.de/bild/bild-2795855_1200_675.webp",
    "txt": "München - Beim traditionellen Mittagsempfang des Bundesverbands der Systemgastronomie e. V. (BdS) in München kamen rund 200 ..."
   },
   {
@@ -68,6 +60,14 @@
    "u": "https://lexpress-franchise.com/de/aktuelles/mmaah-korean-bbq-baut-sein-franchise-in-deutschland-aus-jetzt-ueber-berlin-und-muenchen-hinaus/",
    "img": "https://lexpress-franchise.com/wp-content/uploads/2026/05/restaurant-rote-fliesen-gruppe.png",
    "txt": "Mmaah, das aus Berlin stammende Korean-BBQ-Express-Konzept, treibt sein Franchise-Wachstum in Deutschland voran. Nach 9 eigenen ..."
+  },
+  {
+   "t": "MMAAH Franchise: Korean Streetfood boomt",
+   "q": "franchisecheck",
+   "d": "2026-05-08",
+   "u": "https://www.franchisecheck.de/franchise-aktuell/storys/6179/mmaah-franchise-korean-streetfood-boomt",
+   "img": "https://www.franchisecheck.de/assets/img/logo/Franchise-Check-de.jpg",
+   "txt": "Korean Streetfood gehört zu den spannendsten Gastronomie-Trends weltweit – und genau hier setzt das MMAAH Franchise an."
   },
   {
    "t": "MMAAH! Eat Korean – jetzt auch in Hamburg",
