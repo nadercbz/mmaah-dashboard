@@ -1,0 +1,28 @@
+# Holt zweimal am Tag die neuesten Presseartikel zu Mmaah (tools/presse.py) und legt presse.json neu ab.
+# Wird von deploy_github.py als .github/workflows/presse.yml mit hochgeladen (Nader 05.12.2026).
+name: Presse aktualisieren
+on:
+  schedule:
+    - cron: "17 5,15 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: presse
+  cancel-in-progress: false
+jobs:
+  presse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Artikel holen
+        run: python3 -I tools/presse.py --ziel presse.json || echo "keine neuen Artikel, alte Liste bleibt"
+      - name: Speichern
+        run: |
+          if git diff --quiet -- presse.json; then echo "unveraendert"; exit 0; fi
+          git config user.name "Mmaah Dashboard"
+          git config user.email "noreply@users.noreply.github.com"
+          git add presse.json
+          git commit -q -m "Presse aktualisiert"
+          git push -q
